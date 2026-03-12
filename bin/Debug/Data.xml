@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Automation>
+<Execution>
+	<LoginWithValidData>
+	<url>https://adactinhotelapp.com/</url>
+	<username>mohsinmehboob13</username>
+	<password>3O33W2</password>
+	</LoginWithValidData>
+	<LoginWithInValidData>
+	<url>https://adactinhotelapp.com/</url>
+	<username>mohsinmehboob12</username>
+	<password>81US0P</password>
+	</LoginWithInValidData>
+	<LoginWithInValidData>
+	<url>https://adactinhotelapp.com/</url>
+	<username>mohsinmehboob13</username>
+	<password>81US0J</password>
+	</LoginWithInValidData>
+	<SearchHotelWithValidData>
+	 <location>Sydney</location>
+     <hotel>Hotel Creek</hotel>
+     <roomType>Standard</roomType>
+     <noOfRooms>1 - One</noOfRooms>
+     <checkIn>10/12/2025</checkIn>
+     <checkOut>12/12/2025</checkOut>
+     <adults>2 - Two</adults>
+     <children>0 - None</children>
+	</SearchHotelWithValidData>
+	<SearchHotelWithInValidData>
+	<location>Islamabad</location>
+    <hotel>Hotel Pearl Contiental</hotel>
+    <roomType>Standard</roomType>
+    <noOfRooms>1 - One</noOfRooms>
+    <checkIn>10/12/2025</checkIn>
+    <checkOut>12/12/2025</checkOut>
+    <adults>2 - Two</adults>
+	<children>0 - None</children>
+	</SearchHotelWithInValidData>
+</Execution>
+</Automation>

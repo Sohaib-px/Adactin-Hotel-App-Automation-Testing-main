@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|c:\\users\\mmk\\source\\repos\\muhammadareebiqbal_sp22-bscs-0037_adactinautomation\\testexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|solutionrelative:testexecution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\searchhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|solutionrelative:searchhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\selecthotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|solutionrelative:selecthotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|c:\\users\\mmk\\source\\repos\\muhammadareebiqbal_sp22-bscs-0037_adactinautomation\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|solutionrelative:loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|c:\\users\\mmk\\source\\repos\\muhammadareebiqbal_sp22-bscs-0037_adactinautomation\\corepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|solutionrelative:corepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|c:\\users\\mmk\\source\\repos\\muhammadareebiqbal_sp22-bscs-0037_adactinautomation\\extentreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D54F8-AC69-4203-97F5-DFC746B764BD}|MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation.csproj|solutionrelative:extentreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\LoginPage.cs",
+              "RelativeDocumentMoniker": "LoginPage.cs",
+              "ToolTip": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\LoginPage.cs",
+              "RelativeToolTip": "LoginPage.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T17:19:37.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExtentReport.cs",
+              "DocumentMoniker": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\ExtentReport.cs",
+              "RelativeDocumentMoniker": "ExtentReport.cs",
+              "ToolTip": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\ExtentReport.cs",
+              "RelativeToolTip": "ExtentReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T17:19:32.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CorePage.cs",
+              "DocumentMoniker": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\CorePage.cs",
+              "RelativeDocumentMoniker": "CorePage.cs",
+              "ToolTip": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\CorePage.cs",
+              "RelativeToolTip": "CorePage.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T17:19:28.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SelectHotel.cs",
+              "DocumentMoniker": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\SelectHotel.cs",
+              "RelativeDocumentMoniker": "SelectHotel.cs",
+              "ToolTip": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\SelectHotel.cs",
+              "RelativeToolTip": "SelectHotel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T17:33:39.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SearchHotel.cs",
+              "DocumentMoniker": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\SearchHotel.cs",
+              "RelativeDocumentMoniker": "SearchHotel.cs",
+              "ToolTip": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\SearchHotel.cs",
+              "RelativeToolTip": "SearchHotel.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T16:54:48.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestExecution.cs",
+              "DocumentMoniker": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\TestExecution.cs",
+              "RelativeDocumentMoniker": "TestExecution.cs",
+              "ToolTip": "C:\\Users\\mmk\\source\\repos\\MuhammadAreebIqbal_SP22-BSCS-0037_AdactinAutomation\\TestExecution.cs",
+              "RelativeToolTip": "TestExecution.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAwJIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T15:37:37.803Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
